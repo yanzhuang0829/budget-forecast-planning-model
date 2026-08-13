@@ -12,6 +12,8 @@ It isn't one. COGS has crept from a budgeted 42.0% of revenue to a trailing run-
 
 Scenario planning brackets the range: **$4.0M in the Worst Case, $4.2M Base, $4.3M Best** — even the Best Case, which assumes the COGS trend partially corrects, doesn't fully recover the original budget's margin.
 
+![Budget vs. actual/reforecast revenue, and Operating Income by scenario](rolling_forecast_and_scenarios.png)
+
 ## How it's built
 
 **Monthly P&L (Budget vs. Actual)** — 12-month budget compounds a monthly growth rate off a January starting revenue, with a Q4 seasonal step-up. Actuals are entered through the cutoff month; every variance ($ and %) is a live formula, not a static snapshot.
